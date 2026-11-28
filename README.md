@@ -32,7 +32,8 @@ The report is organized into two main pages:
 ### 📊 Page 1: Sales Overview
 
 <p align="center">
-<img src="Output%20images/Sales_Overview.png" alt="Myntra Sales Overview Dashboard" width="100%">
+<img width="758" height="425" alt="1  Sales Overview" src="https://github.com/user-attachments/assets/ebfe2073-11bd-4a0e-bbb8-3f3ff48f73b8" />
+
 </p>
 
 This page provides a high-level view of sales and order performance through KPI cards and interactive visuals.
@@ -50,7 +51,8 @@ This page provides a high-level view of sales and order performance through KPI 
 ### 🧩 Page 2: Product Analysis
 
 <p align="center">
-<img src="Output%20images/Product_Analysis.png" alt="Myntra Product Analysis Dashboard" width="100%">
+<img width="757" height="424" alt="2  Product Analysis" src="https://github.com/user-attachments/assets/29a4602c-2cc9-465c-8dc8-baf68400f551" />
+
 </p>
 
 This page focuses on the product mix, inventory quantities, revenue contribution, and order-status distribution.
